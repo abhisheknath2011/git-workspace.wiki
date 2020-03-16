@@ -5,5 +5,6 @@ Wiki page for user guide
 |-------------|------------|------------|
 | Cat         | Soccer     | Apple      |
 | Dog         | Basketball | Orange     |
+| Elephant    | Football   | Mango      |
 
 
